@@ -1,0 +1,17 @@
+{
+  "name": "creatos-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Visual AI Workspace on an infinite canvas — multi-source research, side-by-side multi-model AI nodes, inline editing, BYOK & Ollama support.",
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c cyan,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "NODE_ENV=production node server/src/index.js",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

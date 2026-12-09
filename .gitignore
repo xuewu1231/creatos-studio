@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+.env
+.env.local
+# Keep local user API keys & private workspace data out of git
+server/data/
+*.pem
+*.key
